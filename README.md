@@ -1,10 +1,10 @@
 # Dolly partition drive manager!
-** yes its named after actress/singer dolly parton god rest her soul **
+**yes its named after actress/singer dolly parton god rest her soul**
 
 Ever been pissed that Linux Has no proper drive manager on some linux distros?
 Well BOY DO I HAVE THE APP FOR YOU!
 
-** dolly partition drive manager known as DPDN allows you to manage drives like in windows! **
+**dolly partition drive manager known as DPDN allows you to manage drives like in windows!**
 
 ## Features
 
