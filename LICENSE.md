@@ -1,15 +1,15 @@
-PYTHON SOFTWARE FOUNDATION LICENSE VERSION 2 (Defunct draft)
+PYTHON SOFTWARE FOUNDATION LICENSE VERSION 2
 --------------------------------------------
 
-0. This Python Software Foundation License (the "License") applies to any
-original work of authorship (the "Software") whose owner (the "Licensor")
-has placed the following notice immediately following the copyright notice
-for the Software:
+0. This Python Software Foundation License (the "License") applies to
+any original work of authorship (the "Software") whose owner (the
+"Licensor") has placed the following notice immediately following the
+copyright notice for the Software:
 
  "Licensed under the Python Software Foundation License Version 2"
 
 1. This LICENSE AGREEMENT is between the Licensor, and the Individual
-or Organization ("Licensee") accessing and otherwise using the
+or Organization ("Licensee") accessing or otherwise using the
 Software in source or binary form and its associated documentation.
 
 2. Subject to the terms and conditions of this License Agreement,
@@ -29,16 +29,18 @@ the changes made to the Software.
 
 4. Licensor is making the Software available to Licensee on an "AS IS"
 basis.  Licensor MAKES NO REPRESENTATIONS OR WARRANTIES, EXPRESS OR
-IMPLIED.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, Licensor MAKES NO AND
-DISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR FITNESS
-FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE WILL NOT
-INFRINGE ANY THIRD PARTY RIGHTS.
+IMPLIED, WITH RESPECT TO THE SOFTWARE, TO Licensee OR TO ANY OTHER USERS
+OF THE SOFTWARE.  BY WAY OF EXAMPLE, BUT NOT LIMITATION, Licensor MAKES
+NO AND DISCLAIMS ANY REPRESENTATION OR WARRANTY OF MERCHANTABILITY OR
+FITNESS FOR ANY PARTICULAR PURPOSE OR THAT THE USE OF THE SOFTWARE WILL
+NOT INFRINGE ANY THIRD PARTY RIGHTS.
 
-5. Licensor SHALL NOT BE LIABLE TO LICENSEE OR ANY OTHER USERS OF THE
+5.Licensor SHALL NOT BE LIABLE TO Licensee OR ANY OTHER USERS OF THE 
 SOFTWARE FOR ANY INCIDENTAL, SPECIAL, OR CONSEQUENTIAL DAMAGES OR LOSS
-AS A RESULT OF MODIFYING, DISTRIBUTING, OR OTHERWISE USING THE
-SOFTWARE, OR ANY DERIVATIVE THEREOF, EVEN IF ADVISED OF THE
-POSSIBILITY THEREOF.
+(INCLUDING, WITHOUT LIMITATION, DAMAGES FOR LOSS OF BUSINESS PROFITS,
+BUSINESS INTERRUPTION, LOSS OF BUSINESS INFORMATION, OR OTHER PECUNIARY
+LOSS) AS A RESULT OF USING, MODIFYING OR DISTRIBUTING THE SOFTWARE, OR 
+ANY DERIVATIVE THEREOF, EVEN IF ADVISED OF THE POSSIBILITY THEREOF.
 
 6. This License Agreement will automatically terminate upon a material
 breach of its terms and conditions.
@@ -49,6 +51,6 @@ and Licensee.  This License Agreement does not grant permission to use
 Licensor trademarks or trade name in a trademark sense to endorse or
 promote products or services of Licensee, or any third party.
 
-8. By copying, installing or otherwise using the Software, Licensee
-agrees to be bound by the terms and conditions of this License
+8. By accessing, copying, installing or otherwise using the Software,
+Licensee agrees to be bound by the terms and conditions of this License
 Agreement.
