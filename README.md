@@ -192,59 +192,6 @@ Additional interface features:
 
 ---
 
-## Planned Features
-
-The following features are planned for future development and are not currently implemented.
-
-### Advanced Storage Management
-
-- [ ] LUKS encryption management.
-- [ ] LVM management.
-- [ ] RAID management.
-- [ ] Btrfs subvolume management.
-- [ ] Btrfs snapshot management.
-- [ ] Additional filesystem management options.
-
-### Advanced Cloning
-
-- [ ] Filesystem-aware, used-blocks-only cloning.
-- [ ] Support for cloning to smaller drives when the data and partition layout permit it.
-- [ ] Automatic filesystem expansion after cloning.
-- [ ] Additional filesystem resizing support.
-
-### Drive Health and Benchmarking
-
-- [ ] Extended SMART self-tests.
-- [ ] SMART conveyance tests.
-- [ ] Drive temperature history graphs.
-- [ ] Advanced benchmark options.
-- [ ] Benchmark history and comparisons.
-
-### Backup and Recovery
-
-- [ ] Scheduled backups.
-- [ ] Incremental backups.
-- [ ] File recovery.
-- [ ] GNU ddrescue integration.
-- [ ] Secure erase.
-- [ ] TRIM management.
-
-### Storage Analysis
-
-- [ ] Storage analyser.
-- [ ] Duplicate file detection.
-- [ ] Large file identification.
-- [ ] Storage usage visualisation.
-
-### General Improvements
-
-- [ ] Persistent operation history.
-- [ ] Notifications.
-- [ ] Language support.
-- [ ] Further interface improvements.
-
----
-
 ## Project Vision
 
 The long-term goal of Dolly is to become an all-in-one Linux storage management suite, combining the functionality of traditional disk management utilities, partition editors, drive health monitoring tools, benchmarking software and disk imaging applications.
