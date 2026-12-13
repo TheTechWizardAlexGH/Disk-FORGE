@@ -14,4 +14,5 @@ Well BOY DO I HAVE THE APP FOR YOU!
 1. How do i run it? **"download and extract the zip then open a terminal window in your distribution then CD into where you have the extracted zip then type ./run.sh"**
 2. What is DiskFORGE? **"DiskFORGE is a Linux only drive manager designed to be simple and usable rather than using janky terminal commands"**
 3. What Linux distributions does it work on? **"it should work on any Linux distribution but it was primarily tested on Linux Mint"**
-4. What drive types does it recognize? **""** 
+4. What drive types does it recognize? **"it should see ANY type of drive e.g Sata hard drives/sata ssds/m.2 ssds"**
+5. Can it read the drive model? **"it can read the drive's size, Serial number, Model number, Form Factor, Firmware, how its Connected, brand, and more"**
