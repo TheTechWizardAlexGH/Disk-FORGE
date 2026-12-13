@@ -3,7 +3,15 @@
 <img width="1920" height="600" alt="Untitled(1)" src="https://github.com/user-attachments/assets/47f3f460-35ea-4016-b00f-cfe1cc7f0a0b" />
 
 
-Ever been pissed that Linux Has no proper drive manager on some linux distros?
+Ever been pissed that Linux Has no proper drive manager on some Linux distributions?
 Well BOY DO I HAVE THE APP FOR YOU!
 
 **Disk-FORGE allows you to manage drives like in windows!**
+
+
+# Frequently Asked Questions FAQ
+
+1. How do i run it? **"download and extract the zip then open a terminal window in your distribution then CD into where you have the extracted zip then type ./run.sh"**
+2. What is DiskFORGE? **"DiskFORGE is a Linux only drive manager designed to be simple and usable rather than using janky terminal commands"**
+3. What Linux distributions does it work on? **"it should work on any Linux distribution but it was primarily tested on Linux Mint"**
+4. What drive types does it recognize? **""** 
