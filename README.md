@@ -1,6 +1,6 @@
 # Disk-FORGE for linux "A drive manager for linux"
 
-<img width="1920" height="1080" alt="Untitled" src="https://github.com/user-attachments/assets/190c10c0-409f-46fa-9af5-5a7aa55c0ed9" />
+<img width="1920" height="600" alt="Untitled(1)" src="https://github.com/user-attachments/assets/47f3f460-35ea-4016-b00f-cfe1cc7f0a0b" />
 
 
 Ever been pissed that Linux Has no proper drive manager on some linux distros?
