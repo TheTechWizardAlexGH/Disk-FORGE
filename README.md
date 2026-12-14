@@ -18,5 +18,4 @@ Well BOY DO I HAVE THE APP FOR YOU!
 5. Can it read the drive model? **"it can read the drive's size, Serial number, Model number, Form Factor, Firmware, how its Connected, brand, and more"**
 
 # Credits
-Code: Claude AI/TheTechWizardAlex
-User interface: TheTechWizardAlex
+**Code: Claude AI/TheTechWizardAlex, User interface: TheTechWizardAlex, Script Fixing: Claude AI/some discord members, Everything Else: TheTechWizardAlex**
