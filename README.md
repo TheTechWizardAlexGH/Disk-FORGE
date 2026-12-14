@@ -16,6 +16,15 @@ Well BOY DO I HAVE THE APP FOR YOU!
 3. What Linux distributions does it work on? **"it should work on any Linux distribution but it was primarily tested on Linux Mint"**
 4. What drive types does it recognize? **"it should see ANY type of drive e.g Sata hard drives/sata ssds/m.2 ssds"**
 5. Can it read the drive model? **"it can read the drive's size, Serial number, Model number, Form Factor, Firmware, how its Connected, brand, and more"**
+6. Why is the Benchmarking under reporting my drive? **"Make sure your using The fastest port on your computer like a usb 3.0 port"**
+7. What can the health tab Read? **"It can read Temperature, lifetime write size, Bad sectors, Power on time, power cycles,"**
+8. What can the drive backup and cloning do? **"the drive backup allows you to take an image of your drive(it cant be the drive your booted from or be in use by any process) and the cloning feature lets you clone data from one drive to another (the destination drive must fit the data on the drive your cloning and the drive you are cloning cant be the one your booted from or be in use by any process)"**
+
+# Features
+1. Detailed drive Model/brand/type Identifier.
+2. Read/Write speed Benchmarking.
+3. Health and S.M.A.R.T data readings.
+4. Drive backups and cloning (more info in FAQ).
 
 # Credits
 **Code: Claude AI/TheTechWizardAlex, User interface: TheTechWizardAlex, Script Fixing: Claude AI/some discord members, Everything Else: TheTechWizardAlex**
